@@ -7,9 +7,6 @@ const nextConfig = {
     unoptimized: true,
     domains: ['localhost'],
   },
-  experimental: {
-    appDir: true,
-  },
 }
 
 export default nextConfig
