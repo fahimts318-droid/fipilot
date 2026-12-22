@@ -5,17 +5,16 @@ const config: CapacitorConfig = {
   appName: 'FinPilot AI',
   webDir: 'out',
   server: {
-    androidScheme: 'https'
+    androidScheme: 'https',
   },
   plugins: {
     SplashScreen: {
       launchShowDuration: 2000,
-      backgroundColor: "#0B1020",
+      backgroundColor: '#0B1020',
       showSpinner: true,
-      spinnerColor: "#7B3FE4"
+      spinnerColor: '#7B3FE4',
     },
-    语音: {}
-  }
+  },
 };
 
 export default config;
