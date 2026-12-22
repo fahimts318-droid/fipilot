@@ -24,7 +24,7 @@
     "noUncheckedIndexedAccess": true,
     "noFallthroughCasesInSwitch": true,
     "noUnusedLocals": true,
-    "noExplicitAny": true,
+    "noImplicitAny": true,
     "jsx": "react-jsx",
     "incremental": true
   },
